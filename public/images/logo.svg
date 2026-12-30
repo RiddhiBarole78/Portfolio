@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 52" role="img" aria-label="Riddhi Barole Logo">
+  <defs>
+    <linearGradient id="rbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <!-- Emblem Icon -->
+  <rect x="2" y="4" width="44" height="44" rx="12" fill="url(#rbGrad)"/>
+  <!-- Rising Data Bars -->
+  <rect x="11" y="29" width="5.5" height="10" rx="2" fill="url(#barGrad)"/>
+  <rect x="19.5" y="22" width="5.5" height="17" rx="2" fill="url(#barGrad)"/>
+  <rect x="28" y="14" width="5.5" height="25" rx="2" fill="url(#barGrad)"/>
+  <!-- Trend Line + Data Node -->
+  <path d="M12 24 L22 17 L34.5 11.5" fill="none" stroke="#A7F3D0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="35.5" cy="11.5" r="3" fill="#A7F3D0"/>
+  <!-- Brand Typography -->
+  <text x="56" y="25" font-family="Plus Jakarta Sans, Inter, system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="800" letter-spacing="-0.4" fill="#0F172A">Riddhi <tspan fill="#4F46E5">Barole</tspan></text>
+  <text x="57" y="40" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.6" fill="#64748B">DATA ANALYST</text>
+</svg>

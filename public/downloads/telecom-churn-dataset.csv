@@ -1,0 +1,11 @@
+CustomerID,ContractType,TenureMonths,InternetService,TechSupport,OnlineSecurity,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+TC-1001,Month-to-Month,2,Fiber Optic,No,No,Electronic Check,89.40,178.80,Yes
+TC-1002,Two-Year,64,DSL,Yes,Yes,Bank Transfer,56.20,3596.80,No
+TC-1003,Month-to-Month,5,Fiber Optic,No,No,Electronic Check,94.80,474.00,Yes
+TC-1004,One-Year,32,DSL,Yes,No,Credit Card,61.50,1968.00,No
+TC-1005,Month-to-Month,1,Fiber Optic,No,No,Electronic Check,79.95,79.95,Yes
+TC-1006,Two-Year,58,Fiber Optic,Yes,Yes,Credit Card,103.20,5985.60,No
+TC-1007,One-Year,24,No,No,No,Mailed Check,24.80,595.20,No
+TC-1008,Month-to-Month,7,Fiber Optic,No,Yes,Electronic Check,84.10,588.70,Yes
+TC-1009,Two-Year,71,DSL,Yes,Yes,Bank Transfer,67.40,4785.40,No
+TC-1010,Month-to-Month,4,DSL,No,No,Electronic Check,49.90,199.60,Yes

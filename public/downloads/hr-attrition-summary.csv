@@ -1,0 +1,9 @@
+EmployeeID,Department,Role,TenureYears,Overtime,JobSatisfaction,MonthlyIncomeINR,Attrition
+HR-301,Sales,Sales Executive,1,Yes,2,48000,Yes
+HR-302,R&D,Lab Technician,2,Yes,1,39000,Yes
+HR-303,R&D,Research Scientist,6,No,4,92000,No
+HR-304,HR,HR Analyst,4,No,3,58000,No
+HR-305,Finance,Financial Analyst,5,No,4,85000,No
+HR-306,Sales,Account Manager,1,Yes,2,54000,Yes
+HR-307,R&D,Data Engineer,3,No,4,76000,No
+HR-308,Sales,Sales Executive,7,No,3,72000,No

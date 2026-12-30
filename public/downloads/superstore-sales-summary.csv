@@ -1,0 +1,9 @@
+OrderID,OrderDate,Region,Category,SubCategory,Sales,Discount,Profit,ProfitMarginPct
+SS-2001,2026-01-12,West,Technology,Phones,1240.00,0.00,260.40,21.0
+SS-2002,2026-01-18,Central,Furniture,Tables,890.00,0.35,-178.00,-20.0
+SS-2003,2026-02-04,East,Office Supplies,Binders,340.50,0.10,115.77,34.0
+SS-2004,2026-02-22,South,Technology,Accessories,512.00,0.05,128.00,25.0
+SS-2005,2026-03-09,Central,Furniture,Bookcases,680.00,0.30,-102.00,-15.0
+SS-2006,2026-03-27,West,Office Supplies,Paper,215.00,0.00,98.90,46.0
+SS-2007,2026-04-14,East,Technology,Machines,1850.00,0.10,296.00,16.0
+SS-2008,2026-05-03,West,Furniture,Chairs,745.00,0.05,119.20,16.0

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320">
+  <rect width="640" height="320" fill="#0F172A"/>
+  <rect x="48" y="48" width="544" height="224" rx="18" fill="#1E293B" stroke="#F59E0B" stroke-opacity="0.4"/>
+  <rect x="80" y="84" width="100" height="14" rx="7" fill="#F59E0B"/>
+  <text x="80" y="142" fill="#F8FAFC" font-family="Inter,sans-serif" font-size="28" font-weight="800">Python &amp; Pandas EDA</text>
+  <text x="80" y="176" fill="#CBD5E1" font-family="Inter,sans-serif" font-size="16">6-Step Data Cleaning Checklist for Beginners</text>
+  <text x="80" y="226" fill="#FCD34D" font-family="monospace" font-size="15">df.drop_duplicates().pipe(standardize_cols)</text>
+</svg>

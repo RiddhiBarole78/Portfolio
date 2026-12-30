@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320">
+  <rect width="640" height="320" fill="#1E293B"/>
+  <rect x="48" y="48" width="544" height="224" rx="18" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.45"/>
+  <rect x="80" y="84" width="110" height="14" rx="7" fill="#818CF8"/>
+  <text x="80" y="142" fill="#F8FAFC" font-family="Inter,sans-serif" font-size="27" font-weight="800">Engineering → Analytics</text>
+  <text x="80" y="176" fill="#94A3B8" font-family="Inter,sans-serif" font-size="16">From C Programming Logic to Business Strategy</text>
+  <text x="80" y="224" fill="#A7F3D0" font-family="Inter,sans-serif" font-size="13" font-weight="600">SBJITMR, Nagpur • Riddhi Barole</text>
+</svg>

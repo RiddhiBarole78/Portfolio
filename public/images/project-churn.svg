@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg1)"/>
+  <g stroke="#334155" stroke-width="1" stroke-dasharray="4 6" opacity="0.5">
+    <line x1="60" y1="90" x2="580" y2="90"/><line x1="60" y1="150" x2="580" y2="150"/>
+    <line x1="60" y1="210" x2="580" y2="210"/><line x1="60" y1="270" x2="580" y2="270"/>
+  </g>
+  <text x="60" y="54" fill="#F8FAFC" font-family="Inter,sans-serif" font-size="18" font-weight="700">Telecom Churn Rate by Contract Segment</text>
+  <text x="60" y="74" fill="#94A3B8" font-family="Inter,sans-serif" font-size="12">7,043 Subscribers • Month-to-Month = 42.7% Churn</text>
+  <rect x="90" y="108" width="68" height="162" rx="8" fill="#F43F5E"/>
+  <rect x="195" y="218" width="68" height="52" rx="8" fill="url(#bar1)"/>
+  <rect x="300" y="254" width="68" height="16" rx="6" fill="#10B981"/>
+  <rect x="405" y="204" width="68" height="66" rx="8" fill="#38BDF8"/>
+  <rect x="510" y="124" width="68" height="146" rx="8" fill="#FB923C"/>
+  <g fill="#E2E8F0" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+    <text x="124" y="100">42.7%</text><text x="229" y="210">11.3%</text><text x="334" y="246">2.8%</text>
+    <text x="439" y="196">15.2%</text><text x="544" y="116">39.4%</text>
+  </g>
+  <g fill="#94A3B8" font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
+    <text x="124" y="294">M-to-M</text><text x="229" y="294">1-Year</text><text x="334" y="294">2-Year</text>
+    <text x="439" y="294">Support</text><text x="544" y="294">No Support</text>
+  </g>
+</svg>

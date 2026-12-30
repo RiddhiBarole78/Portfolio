@@ -1,0 +1,61 @@
+you are a senior software engineer
+tour task is to build web application 
+TEch Stack:
+FE: HTML,Tailwind CSS,JS
+BE: NodeJS,SQLite
+
+Brand NAme: Riddhi Barole(create logo accordingly)
+Brand Type:Personal portfolio website
+logo:add_reletive_path
+
+IMPORTANT 
+Deployable on Render
+
+Personal portfolio website
+
+1. Hero Section (The Hook)
+
+• Headline: State who you are and your goal immediately (e.g., "Aspiring Data Analyst | Engineering Student turning raw data into actionable business insights").
+• Call-to-Action (CTA) Buttons: Include prominent buttons for "View My Projects" and "Download Resume."
+
+2. Featured Data Projects (Most Important Section)
+
+Large companies want to see how you clean, analyze, and visualize data. Include 3 to 4 strong projects, each structured as a mini case study:
+• The Business Problem: What question were you trying to answer? (e.g., "Why are customer churn rates increasing in the telecom sector?")
+• Tools Used: Highlight Excel (Pivot Tables, VLOOKUP/XLOOKUP, dashboards) and Python (Pandas, NumPy, Matplotlib/Seaborn).
+• The Process & Insights: Briefly explain how you cleaned the data and what patterns you found.
+• Visuals: Embed screenshots of your charts, graphs, or interactive dashboards.
+• Links: Add a link to the raw code on GitHub or a downloadable link to your Excel workbook.
+
+3. Skills & Tech Stack
+
+Group your skills cleanly so recruiters can scan them in seconds:
+• Data Analysis & Visualization: Advanced Excel, Python (Pandas, NumPy, Matplotlib), SQL (Note: If you aren't learning SQL yet, add it to your list—almost all big companies require it).
+• Programming: C, Python.
+• Soft Skills: Data Storytelling, Presentation Skills, Cross-functional Communication. (Tip: Prove your presentation skills by linking a 2-minute Loom/YouTube video of you walking through one of your projects!)
+
+4. About Me & Education
+
+• Education: Mention your Bachelor of Engineering degree at S.B. Jain Institute of Technology, Management and Research (SBJITMR), Nagpur, along with your expected graduation year.
+• Your Story: Write a short paragraph connecting your engineering background (logical thinking, C programming) to your passion for data analytics and business strategy.
+
+5. Certifications & Extracurriculars
+
+• List any completed data analytics courses (e.g., from Coursera, Google, or Microsoft).
+• Mention any college hackathons, technical fests at SBJITMR, or leadership roles where you used your communication and presentation skills.
+
+6. Contact & Social Links
+
+• Direct Contact: An email address and a simple contact form.
+• Professional Profiles: Links to your LinkedIn, GitHub (crucial for Python/data code), and Kaggle (if you participate in data competitions).
+
+MOST IMPORTANT PART 
+SEO- 
+1.Add Meta Title,Meta Desc and Meta Keywords as per Popular Keywords relevant to this brand 
+2.Create at least 5 Blogs to gain maximum traffic.
+3.Make sure website follows all the google &Bing SEO Rules
+4.Create sitemap.mxl,robots.txt(allow all bots)
+5.Terms,Condition,Privacy Policy,Cookie Policy,GDPR Compliance,Cookie Policy Acceptance
+
+UI/UX
+use best UI/UX with advanced animations relevant to the brand.

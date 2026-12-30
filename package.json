@@ -1,0 +1,30 @@
+{
+  "name": "riddhi-barole-portfolio",
+  "version": "1.0.0",
+  "description": "Personal Data Analyst Portfolio Website for Riddhi Barole - Engineering Student & Aspiring Data Analyst at SBJITMR, Nagpur.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "Riddhi Barole",
+    "Data Analyst Portfolio",
+    "SBJITMR Nagpur",
+    "Excel Dashboard",
+    "Python Data Analysis",
+    "SQL Portfolio"
+  ],
+  "author": "Riddhi Barole",
+  "license": "MIT",
+  "dependencies": {
+    "compression": "^1.7.5",
+    "express": "^4.21.2",
+    "git": "^0.1.5",
+    "helmet": "^8.0.0",
+    "sql.js": "^1.12.0"
+  }
+}

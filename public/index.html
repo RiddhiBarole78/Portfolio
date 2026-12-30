@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riddhi Barole | Aspiring Data Analyst &amp; Engineering Student Portfolio</title>
+  <meta name="description" content="Personal portfolio of Riddhi Barole — Aspiring Data Analyst &amp; B.E. Student at SBJITMR, Nagpur. Turning raw data into actionable business insights with Excel, SQL, Python (Pandas, NumPy, Matplotlib), and C." />
+  <meta name="keywords" content="Riddhi Barole, Data Analyst Portfolio, Aspiring Data Analyst, SBJITMR Nagpur, Excel Dashboard, Pivot Tables, XLOOKUP, Python Pandas NumPy Matplotlib, SQL Data Analyst, Data Storytelling, C Programming" />
+  <meta name="author" content="Riddhi Barole" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="googlebot" content="index, follow" />
+  <meta name="bingbot" content="index, follow" />
+  <link rel="canonical" href="/" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:title" content="Riddhi Barole | Aspiring Data Analyst Portfolio" />
+  <meta property="og:description" content="Engineering student at SBJITMR, Nagpur turning raw data into actionable business insights using Excel, SQL, Python &amp; storytelling." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Riddhi Barole" />
+  <meta property="og:image" content="images/project-churn.svg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Riddhi Barole | Aspiring Data Analyst" />
+  <meta name="twitter:description" content="Data analytics case studies, Excel dashboards, SQL queries, Python EDA &amp; blog articles by Riddhi Barole." />
+  <meta name="twitter:image" content="images/project-churn.svg" />
+
+  <!-- Favicon (relative path) -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: { indigo: '#4f46e5', emerald: '#059669' }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Chart.js for interactive dashboards -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- JSON-LD Structured Data (Google & Bing Rich Results) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "name": "Riddhi Barole",
+        "jobTitle": "Aspiring Data Analyst",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "S.B. Jain Institute of Technology, Management and Research (SBJITMR), Nagpur"
+        },
+        "knowsAbout": ["Data Analysis", "Advanced Excel", "SQL", "Python", "Pandas", "NumPy", "Matplotlib", "C Programming", "Data Storytelling"],
+        "sameAs": [
+          "https://linkedin.com/in/riddhibarole",
+          "https://github.com/riddhibarole",
+          "https://kaggle.com/riddhibarole"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Riddhi Barole — Data Analyst Portfolio",
+        "description": "Personal portfolio showcasing data analytics projects, technical skills, certifications, and SEO blog articles."
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased transition-colors duration-300">
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-indigo-600 via-violet-500 to-emerald-500 z-50" style="width:0%"></div>
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/85 dark:bg-slate-950/85 backdrop-blur-lg border-b border-slate-200/80 dark:border-slate-800/80">
+    <nav class="max-w-7xl mx-auto px-5 h-16 flex items-center justify-between gap-4" aria-label="Main Navigation">
+      <a href="#top" class="flex items-center shrink-0" aria-label="Riddhi Barole Home">
+        <img id="header-logo" src="images/logo.svg" alt="Riddhi Barole Data Analyst Logo" class="h-10 w-auto" />
+      </a>
+
+      <div class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#projects" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Projects</a>
+        <a href="#skills" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Skills</a>
+        <a href="#about" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">About</a>
+        <a href="#certifications" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Certifications</a>
+        <a href="/blog" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Blog</a>
+      </div>
+
+      <div class="flex items-center gap-2.5">
+        <button id="theme-toggle" type="button" class="p-2 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Toggle dark mode">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="#contact" class="hidden sm:inline-flex px-4 py-2 rounded-lg bg-slate-900 dark:bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-600 dark:hover:bg-indigo-500 transition-colors">Hire Me</a>
+        <button id="mobile-menu-btn" type="button" class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-700" aria-label="Open menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden px-5 pb-5 pt-2 bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 space-y-2 text-sm font-medium">
+      <a href="#projects" class="block py-2 text-slate-700 dark:text-slate-200">Projects</a>
+      <a href="#skills" class="block py-2 text-slate-700 dark:text-slate-200">Skills</a>
+      <a href="#about" class="block py-2 text-slate-700 dark:text-slate-200">About &amp; Education</a>
+      <a href="#certifications" class="block py-2 text-slate-700 dark:text-slate-200">Certifications</a>
+      <a href="/blog" class="block py-2 text-indigo-600 dark:text-indigo-400 font-semibold">Blog (5 Guides)</a>
+      <a href="#contact" class="block py-2.5 text-center rounded-xl bg-indigo-600 text-white font-semibold mt-2">Contact Me</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== 1. HERO SECTION ==================== -->
+    <section class="relative overflow-hidden data-grid-bg pt-16 pb-20 md:pt-24 md:pb-28">
+      <!-- Ambient glowing orbs -->
+      <div class="pointer-events-none absolute -top-24 -left-24 w-96 h-96 rounded-full bg-indigo-500/15 blur-3xl animate-pulse-soft"></div>
+      <div class="pointer-events-none absolute -bottom-24 -right-24 w-96 h-96 rounded-full bg-emerald-500/15 blur-3xl animate-pulse-soft"></div>
+
+      <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-12 gap-12 items-center relative">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/90 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-sm text-slate-700 dark:text-slate-200">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+            Open to Data Analyst Internships &amp; Entry-Level Roles
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.09]">
+            Aspiring Data Analyst <span class="gradient-text">turning raw data</span> into actionable business insights.
+          </h1>
+
+          <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
+            Hi, I'm <strong class="text-slate-900 dark:text-white">Riddhi Barole</strong> — an Engineering Student at SBJITMR, Nagpur. I combine logical thinking, <strong>Advanced Excel</strong>, <strong>SQL</strong>, and <strong>Python</strong> to uncover patterns, build crisp dashboards, and drive smart business decisions.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a href="#projects" class="px-6 py-3.5 rounded-xl bg-indigo-600 text-white font-semibold text-sm shadow-lg shadow-indigo-500/25 hover:bg-indigo-700 hover:-translate-y-0.5 transition-all">
+              View My Projects →
+            </a>
+            <a href="/resume.html" class="px-6 py-3.5 rounded-xl bg-white dark:bg-slate-900 text-slate-900 dark:text-white font-semibold text-sm border border-slate-300 dark:border-slate-700 hover:border-indigo-500 hover:-translate-y-0.5 transition-all inline-flex items-center gap-2">
+              <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0-4-4m4 4 4-4M4 20h16"/></svg>
+              Download Resume
+            </a>
+          </div>
+
+          <!-- Quick Proof Counters -->
+          <div class="grid grid-cols-3 gap-4 max-w-lg pt-6 border-t border-slate-200/80 dark:border-slate-800">
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white" data-count="4" data-suffix="+">0</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">End-to-End Case Studies</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white" data-count="18500" data-suffix="+">0</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Rows Cleaned &amp; Analyzed</div>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white" data-count="5" data-suffix="">0</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">In-Depth Analytics Blogs</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Live Analytics Dashboard Card -->
+        <div class="lg:col-span-5 relative">
+          <div class="animate-float bg-white/95 dark:bg-slate-900/95 backdrop-blur rounded-3xl border border-slate-200 dark:border-slate-800 shadow-2xl shadow-indigo-900/10 p-6">
+            <div class="flex items-center justify-between mb-4">
+              <div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Live Portfolio Snapshot</div>
+                <div class="text-base font-bold text-slate-900 dark:text-white">Retention vs. Margin Trend</div>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300">+17.4% Peak</span>
+            </div>
+            <div class="h-52 relative">
+              <canvas id="hero-analytics-chart" aria-label="Interactive retention and profit margin line chart"></canvas>
+            </div>
+            <div class="grid grid-cols-3 gap-2.5 mt-5 pt-4 border-t border-slate-100 dark:border-slate-800">
+              <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 p-2.5 text-center">
+                <div class="text-[11px] text-slate-500 dark:text-slate-400">Excel</div>
+                <div class="text-sm font-bold text-slate-900 dark:text-white">Pivot • XLOOKUP</div>
+              </div>
+              <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 p-2.5 text-center">
+                <div class="text-[11px] text-slate-500 dark:text-slate-400">Python</div>
+                <div class="text-sm font-bold text-slate-900 dark:text-white">Pandas • NumPy</div>
+              </div>
+              <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 p-2.5 text-center">
+                <div class="text-[11px] text-slate-500 dark:text-slate-400">Database</div>
+                <div class="text-sm font-bold text-slate-900 dark:text-white">SQL • CTEs</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating insight pill -->
+          <div class="hidden sm:flex animate-float-delay items-center gap-3 absolute -bottom-5 -left-6 bg-slate-900 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700">
+            <div class="flex items-end gap-1 h-7">
+              <span class="w-1.5 h-3 bg-indigo-400 rounded-full hero-bar"></span>
+              <span class="w-1.5 h-5 bg-indigo-300 rounded-full hero-bar"></span>
+              <span class="w-1.5 h-7 bg-emerald-400 rounded-full hero-bar"></span>
+            </div>
+            <div>
+              <div class="text-[11px] text-slate-300">Churn Reduction</div>
+              <div class="text-sm font-extrabold text-emerald-300">-19% Projected</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. FEATURED DATA PROJECTS ==================== -->
+    <section id="projects" class="py-20 bg-white dark:bg-slate-950 border-t border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5">
+        <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div class="max-w-2xl">
+            <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Portfolio Case Studies</span>
+            <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mt-2">Featured Data Projects</h2>
+            <p class="text-slate-600 dark:text-slate-400 mt-2">Every project is structured as a mini business case study: the problem, cleaning process, tools used, visuals, and downloadable Excel/CSV workbook.</p>
+          </div>
+
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter projects by tool">
+            <button type="button" data-filter="all" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-indigo-600 text-white border border-indigo-600 shadow-sm transition-colors">All (4)</button>
+            <button type="button" data-filter="Excel" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-colors">Excel</button>
+            <button type="button" data-filter="Python" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-colors">Python</button>
+            <button type="button" data-filter="SQL" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-colors">SQL</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="grid md:grid-cols-2 gap-8">
+          <!-- Populated dynamically from SQLite via /api/projects -->
+          <div class="col-span-2 text-center py-12 text-slate-400 text-sm">Loading data projects...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SKILLS & TECH STACK ==================== -->
+    <section id="skills" class="py-20 bg-slate-50 dark:bg-slate-900/50 border-t border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5">
+        <div class="reveal max-w-2xl mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Core Capabilities</span>
+          <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mt-2">Skills &amp; Tech Stack</h2>
+          <p class="text-slate-600 dark:text-slate-400 mt-2">Cleanly grouped so recruiters and hiring managers can scan my technical and communication strengths in seconds.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 reveal">
+          <!-- Data Analysis & Visualization -->
+          <div class="card-lift bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-7 shadow-sm">
+            <div class="w-11 h-11 rounded-xl bg-indigo-50 dark:bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18M7 15l4-4 4 3 5-6"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Data Analysis &amp; Visualization</h3>
+            <div class="space-y-3.5">
+              <div>
+                <div class="flex justify-between text-xs font-semibold mb-1"><span>Advanced Excel (Pivot, XLOOKUP)</span><span class="text-indigo-600">90%</span></div>
+                <div class="h-2 rounded-full bg-slate-100 dark:bg-slate-800"><div class="h-2 rounded-full bg-indigo-600" style="width:90%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs font-semibold mb-1"><span>Python (Pandas, NumPy, Matplotlib)</span><span class="text-indigo-600">85%</span></div>
+                <div class="h-2 rounded-full bg-slate-100 dark:bg-slate-800"><div class="h-2 rounded-full bg-indigo-500" style="width:85%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs font-semibold mb-1"><span>SQL (Joins, CTEs, Window Funcs)</span><span class="text-emerald-600">82%</span></div>
+                <div class="h-2 rounded-full bg-slate-100 dark:bg-slate-800"><div class="h-2 rounded-full bg-emerald-500" style="width:82%"></div></div>
+              </div>
+              <p class="text-xs text-slate-500 dark:text-slate-400 pt-1">Also exploring Seaborn, Power Query, and dashboard storytelling KPIs.</p>
+            </div>
+          </div>
+
+          <!-- Programming -->
+          <div class="card-lift bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-7 shadow-sm">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 dark:bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Programming &amp; Tools</h3>
+            <ul class="space-y-3 text-sm text-slate-700 dark:text-slate-300">
+              <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-emerald-500"></span><strong>Python</strong> — Data cleaning, EDA, scripting</li>
+              <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-indigo-500"></span><strong>C Programming</strong> — Logic, pointers &amp; algorithms</li>
+              <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-sky-500"></span><strong>SQL (SQLite / MySQL)</strong> — Analytical querying</li>
+              <li class="flex items-center gap-2.5"><span class="w-2 h-2 rounded-full bg-amber-500"></span><strong>Git, GitHub &amp; Jupyter</strong> — Version control &amp; notebooks</li>
+            </ul>
+          </div>
+
+          <!-- Soft Skills + 2-Min Video Walkthrough -->
+          <div class="card-lift bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-7 shadow-sm flex flex-col">
+            <div class="w-11 h-11 rounded-xl bg-violet-50 dark:bg-violet-500/15 text-violet-600 dark:text-violet-400 flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-5l-5 5v-5Z"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Soft Skills &amp; Storytelling</h3>
+            <ul class="space-y-2.5 text-sm text-slate-700 dark:text-slate-300 mb-6 flex-1">
+              <li>• <strong>Data Storytelling</strong> — Executive-ready summaries</li>
+              <li>• <strong>Presentation Skills</strong> — Clear slide &amp; demo pitches</li>
+              <li>• <strong>Cross-functional Communication</strong> — Translating metrics to business action</li>
+            </ul>
+            <button id="open-walkthrough-btn" type="button" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 dark:bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-600 transition-colors inline-flex items-center justify-center gap-2">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              Watch 2-Min Project Walkthrough
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. ABOUT ME & EDUCATION ==================== -->
+    <section id="about" class="py-20 bg-white dark:bg-slate-950 border-t border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-12 gap-12 items-center reveal">
+        <div class="lg:col-span-6 space-y-5">
+          <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">About Me</span>
+          <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">Engineering rigor meets business strategy.</h2>
+          <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+            My journey into data analytics started with my engineering coursework—specifically <strong>C programming and logical problem-solving</strong>. Writing structured code taught me to break ambiguous problems into clean, testable steps and pay close attention to edge cases.
+          </p>
+          <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+            Today, I apply that same precision to <strong>data cleaning, exploratory analysis, SQL querying, and Excel dashboard design</strong>. What excites me most is translating raw spreadsheets into clear stories that help product, marketing, and leadership teams make smarter decisions faster.
+          </p>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="bg-gradient-to-br from-indigo-50 via-white to-emerald-50 dark:from-slate-900 dark:via-slate-900 dark:to-slate-800 rounded-3xl border border-slate-200 dark:border-slate-700 p-8 shadow-sm">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-11 h-11 rounded-xl bg-indigo-600 text-white flex items-center justify-center">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 14 21 9l-9-5-9 5 9 5Zm0 0 6.16-3.422A12.08 12.08 0 0 1 18.8 17M12 14v7"/></svg>
+              </div>
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Education</div>
+                <div class="text-lg font-extrabold text-slate-900 dark:text-white">Bachelor of Engineering (B.E.)</div>
+              </div>
+            </div>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white">S.B. Jain Institute of Technology, Management and Research (SBJITMR), Nagpur</h3>
+            <p class="text-sm font-semibold text-emerald-700 dark:text-emerald-400 mt-1">Expected Graduation: 2027</p>
+            <ul class="mt-5 space-y-2 text-sm text-slate-600 dark:text-slate-300">
+              <li>• Core Foundations: C Programming, Data Structures &amp; Logical Thinking</li>
+              <li>• Quantitative Strength: Engineering Mathematics, Probability &amp; Statistics</li>
+              <li>• Focus Area: Applied Data Analytics, Visualization &amp; Business Reporting</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. CERTIFICATIONS & EXTRACURRICULARS ==================== -->
+    <section id="certifications" class="py-20 bg-slate-50 dark:bg-slate-900/50 border-t border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5">
+        <div class="reveal max-w-2xl mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Growth &amp; Leadership</span>
+          <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mt-2">Certifications &amp; Extracurriculars</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+          <div class="card-lift bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6">
+            <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-indigo-50 text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300">Coursera • Google</span>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white mt-4 mb-1.5">Google Data Analytics Certificate</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Covered data cleaning, SQL analysis, spreadsheets, visualizations, and stakeholder presentations.</p>
+          </div>
+          <div class="card-lift bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6">
+            <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300">Microsoft</span>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white mt-4 mb-1.5">Excel for Data Analysis &amp; Dashboards</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Hands-on mastery of Pivot Tables, XLOOKUP, Power Query transformations, and KPI design.</p>
+          </div>
+          <div class="card-lift bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6">
+            <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-sky-50 text-sky-700 dark:bg-sky-500/15 dark:text-sky-300">SQL &amp; Python</span>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white mt-4 mb-1.5">SQL &amp; Pandas Analytics Track</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Practical training in relational joins, CTEs, window functions, and Python EDA workflows.</p>
+          </div>
+          <div class="card-lift bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6">
+            <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-50 text-amber-700 dark:bg-amber-500/15 dark:text-amber-300">SBJITMR Campus</span>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white mt-4 mb-1.5">Hackathons &amp; Technical Fests</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Active participant &amp; presenter at SBJITMR tech fests, honing teamwork and live demo storytelling.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SEO BLOG SECTION (5 BLOGS) ==================== -->
+    <section id="blog" class="py-20 bg-white dark:bg-slate-950 border-t border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5">
+        <div class="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div class="max-w-2xl">
+            <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Knowledge Hub</span>
+            <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mt-2">Latest Analytics Articles</h2>
+            <p class="text-slate-600 dark:text-slate-400 mt-2">5 SEO-optimized guides covering Excel dashboards, SQL interview queries, Python data cleaning, and career advice.</p>
+          </div>
+          <a href="/blog" class="text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:underline shrink-0">Browse All Articles →</a>
+        </div>
+
+        <div id="blogs-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+          <!-- Loaded dynamically from /api/blogs -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. CONTACT & SOCIAL LINKS ==================== -->
+    <section id="contact" class="py-20 bg-slate-50 dark:bg-slate-900/50 border-t border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-12 gap-12 items-start reveal">
+        <div class="lg:col-span-5 space-y-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Get In Touch</span>
+          <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">Let's turn your data into clarity.</h2>
+          <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+            Looking for an enthusiastic Data Analyst intern, entry-level analyst, or hackathon collaborator? Feel free to email me directly or send a quick note using the form.
+          </p>
+
+          <div class="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+            <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Direct Email</div>
+            <a href="mailto:riddhi.barole@example.com" class="text-base font-bold text-indigo-600 dark:text-indigo-400 hover:underline block">riddhi.barole@example.com</a>
+            <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-3">
+              <a href="https://linkedin.com/in/riddhibarole" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 hover:bg-indigo-600 hover:text-white transition-colors">LinkedIn ↗</a>
+              <a href="https://github.com/riddhibarole" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 hover:bg-slate-900 hover:text-white transition-colors">GitHub ↗</a>
+              <a href="https://kaggle.com/riddhibarole" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 hover:bg-sky-600 hover:text-white transition-colors">Kaggle ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <form id="contact-form" class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-sm p-7 sm:p-9 space-y-5">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="c-name" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">Your Name *</label>
+                <input id="c-name" name="name" type="text" required placeholder="Priya Sharma" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+              </div>
+              <div>
+                <label for="c-email" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">Email Address *</label>
+                <input id="c-email" name="email" type="email" required placeholder="priya@company.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+              </div>
+            </div>
+            <div>
+              <label for="c-subject" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">Subject</label>
+              <input id="c-subject" name="subject" type="text" placeholder="Data Analyst Internship Opportunity" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            </div>
+            <div>
+              <label for="c-message" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 mb-1.5">Message *</label>
+              <textarea id="c-message" name="message" rows="4" required placeholder="Hi Riddhi, I reviewed your Telecom Churn project and would love to connect..." class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+            </div>
+            <button id="contact-submit" type="submit" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-indigo-600 text-white text-sm font-semibold shadow-lg shadow-indigo-500/20 hover:bg-indigo-700 transition-all">
+              Send Message
+            </button>
+            <p class="text-[11px] text-slate-500">By submitting this form, you agree to our <a href="/privacy-policy" class="underline hover:text-indigo-600">Privacy Policy</a> and <a href="/gdpr" class="underline hover:text-indigo-600">GDPR Notice</a>.</p>
+            <div id="contact-feedback" class="hidden" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-slate-950 text-slate-300">
+    <div class="max-w-7xl mx-auto px-5 py-14 grid md:grid-cols-12 gap-10 border-b border-slate-800">
+      <div class="md:col-span-5">
+        <img src="images/logo-light.svg" alt="Riddhi Barole Logo" class="h-10 w-auto mb-3" />
+        <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
+          Personal portfolio of Riddhi Barole — Aspiring Data Analyst &amp; B.E. Student at SBJITMR, Nagpur. Powered by HTML, Tailwind CSS, JS, Node.js &amp; SQLite.
+        </p>
+      </div>
+      <div class="md:col-span-3 space-y-2.5 text-sm">
+        <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Navigation</div>
+        <a href="#projects" class="block hover:text-white transition-colors">Featured Projects</a>
+        <a href="#skills" class="block hover:text-white transition-colors">Skills &amp; Tech Stack</a>
+        <a href="#about" class="block hover:text-white transition-colors">About &amp; Education</a>
+        <a href="/blog" class="block hover:text-white transition-colors">Blog (5 Articles)</a>
+        <a href="/resume.html" class="block hover:text-white transition-colors">Resume</a>
+      </div>
+      <div class="md:col-span-4 space-y-2.5 text-sm">
+        <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Legal &amp; SEO</div>
+        <a href="/terms" class="block hover:text-white transition-colors">Terms &amp; Conditions</a>
+        <a href="/privacy-policy" class="block hover:text-white transition-colors">Privacy Policy</a>
+        <a href="/cookie-policy" class="block hover:text-white transition-colors">Cookie Policy</a>
+        <a href="/gdpr" class="block hover:text-white transition-colors">GDPR Compliance</a>
+        <a href="#" id="cookie-reset-link" class="block hover:text-white transition-colors">Cookie Preferences</a>
+        <a href="/sitemap.xml" class="block hover:text-white transition-colors">XML Sitemap</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-5 py-6 text-xs text-slate-500 flex flex-col sm:flex-row justify-between gap-2">
+      <span>© 2026 Riddhi Barole. All rights reserved.</span>
+      <span>Built for clarity, speed, and Google &amp; Bing SEO.</span>
+    </div>
+  </footer>
+
+  <!-- ==================== CASE STUDY MODAL ==================== -->
+  <div id="project-modal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm p-4 overflow-y-auto flex items-center justify-center" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+    <div class="modal-animate bg-white dark:bg-slate-900 rounded-3xl max-w-3xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 dark:border-slate-700 my-8 relative">
+      <button id="pm-close" type="button" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 flex items-center justify-center font-bold" aria-label="Close modal">✕</button>
+      <div id="pm-category" class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400 mb-1"></div>
+      <h3 id="pm-title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white pr-10 mb-4"></h3>
+
+      <div class="p-4 rounded-2xl bg-amber-50 dark:bg-amber-500/10 border border-amber-100 dark:border-amber-500/20 mb-5">
+        <div class="text-xs font-bold uppercase text-amber-700 dark:text-amber-300 mb-1">The Business Problem</div>
+        <p id="pm-problem" class="text-sm text-slate-700 dark:text-slate-300"></p>
+      </div>
+
+      <div class="h-56 bg-slate-50 dark:bg-slate-800/50 rounded-2xl p-4 border border-slate-200/80 dark:border-slate-700 mb-5">
+        <canvas id="pm-chart"></canvas>
+      </div>
+
+      <div id="pm-tools" class="flex flex-wrap gap-2 mb-6"></div>
+
+      <div class="grid sm:grid-cols-2 gap-6 mb-6">
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Process &amp; Data Cleaning</h4>
+          <ol id="pm-process" class="list-decimal pl-5 space-y-1.5 text-sm text-slate-700 dark:text-slate-300"></ol>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Key Insights &amp; Impact</h4>
+          <ul id="pm-insights" class="space-y-1.5 text-sm text-slate-700 dark:text-slate-300"></ul>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-3 pt-4 border-t border-slate-200 dark:border-slate-800">
+        <a id="pm-github" href="#" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl bg-slate-900 dark:bg-indigo-600 text-white text-sm font-semibold hover:opacity-90 transition">View Code on GitHub ↗</a>
+        <a id="pm-workbook" href="#" download class="px-5 py-2.5 rounded-xl bg-emerald-600 text-white text-sm font-semibold hover:bg-emerald-700 transition">Download Excel/CSV</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 2-MINUTE WALKTHROUGH MODAL ==================== -->
+  <div id="video-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm p-4 flex items-center justify-center" role="dialog" aria-modal="true" aria-labelledby="vm-title">
+    <div class="modal-animate bg-white dark:bg-slate-900 rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 dark:border-slate-700 relative">
+      <button id="vm-close" type="button" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center font-bold" aria-label="Close video modal">✕</button>
+      <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Data Storytelling Demo</span>
+      <h3 id="vm-title" class="text-xl font-extrabold text-slate-900 dark:text-white mt-1 mb-4">2-Minute Project Walkthrough</h3>
+      <div class="rounded-2xl bg-slate-950 text-slate-200 p-8 text-center border border-slate-800">
+        <div class="w-14 h-14 mx-auto rounded-full bg-indigo-600/90 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        </div>
+        <p class="text-sm font-semibold mb-2">Replace with your Loom / YouTube embed URL</p>
+        <p class="text-xs text-slate-400 leading-relaxed">In this walkthrough, Riddhi explains the Telecom Customer Churn dashboard: business problem, Pandas cleaning steps, Excel Pivot validation, and top retention recommendation.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== GDPR COOKIE CONSENT BANNER ==================== -->
+  <div id="cookie-banner" class="hidden fixed bottom-4 left-4 right-4 max-w-3xl mx-auto z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur-lg border border-slate-200 dark:border-slate-700 rounded-2xl shadow-2xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4" role="region" aria-label="Cookie consent">
+    <div class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+      <strong class="text-slate-900 dark:text-white">We respect your privacy (GDPR).</strong>
+      We use essential storage for theme &amp; preference state, and optional analytics cookies to improve content. Read our <a href="/cookie-policy" class="text-indigo-600 underline">Cookie Policy</a> &amp; <a href="/privacy-policy" class="text-indigo-600 underline">Privacy Policy</a>.
+    </div>
+    <div class="flex items-center gap-2 shrink-0">
+      <button id="cookie-essential-only" type="button" class="px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Essential Only</button>
+      <button id="cookie-accept-all" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-700 transition-colors">Accept All</button>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
